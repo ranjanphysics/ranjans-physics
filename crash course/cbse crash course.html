@@ -38,7 +38,7 @@
       "url": "https://www.ranjanphysics.in/",
       "logo": "https://www.ranjanphysics.in/logo.png",
       "description": "Coaching for Classes 9–12, Foundation, CBSE Board exams, JEE, NEET and Olympiad preparation. Class 10 Science Crash Course 2027 is an online batch on Google Meet.",
-      "telephone": "+91-9112257077",
+      "telephone": "+91-9122557077",
       "areaServed": [
         { "@type": "City", "name": "Sasaram" },
         { "@type": "AdministrativeArea", "name": "Bihar" },
@@ -2831,6 +2831,96 @@ a[data-home-link="true"]{cursor:pointer}
 
 .mobile-crash-course{display:block;margin:10px 14px;padding:12px 14px;border-radius:8px;background:#e31b23;color:#fff!important;text-align:center;font-weight:800;text-decoration:none;}
 .mobile-crash-course:hover{background:#bd1018;}
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
 </style>
 <style id="course-dropdown-final-fix">
 /* ===== RANJAN'S PHYSICS — COMMON COURSES DROPDOWN FIX ===== */
@@ -2908,6 +2998,96 @@ a[data-home-link="true"]{cursor:pointer}
     display: none;
   }
 }
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
 </style>
 <script id="course-dropdown-final-fix-js">
 (function () {
@@ -3239,6 +3419,96 @@ a[data-home-link="true"]{cursor:pointer}
 .hero > .container > .hero-visual{
   display:none !important;
 }
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
 </style>
 <style id="rp-carousel-no-crop-final">
 /* FINAL CAROUSEL PATCH — NEVER CROP THE ORIGINAL BANNER */
@@ -3300,6 +3570,96 @@ a[data-home-link="true"]{cursor:pointer}
     bottom:7px;
   }
 }
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
 </style>
 <style id="carousel-natural-size-final">
 /* =========================================================
@@ -3347,10 +3707,190 @@ a[data-home-link="true"]{cursor:pointer}
   object-fit:initial !important;
   object-position:initial !important;
 }
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
 </style>
 <style id="rpst-2027-link-style">
 .rpst-2027-link{display:inline-block;font-weight:800;text-decoration:none;margin:4px 4px;padding:10px 14px;border-radius:7px;white-space:nowrap;font-size:13px;background:#e31b23;color:#fff!important;box-shadow:0 3px 10px rgba(227,27,35,.22);transition:background .2s,transform .2s;}
 .rpst-2027-link:hover{text-decoration:none;background:#bd1018;transform:translateY(-1px);}
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
 </style>
 <style>
 
@@ -3364,6 +3904,96 @@ a[data-home-link="true"]{cursor:pointer}
 .crash-course-hero-btn{background:#e31b23!important;color:#fff!important;border:1px solid #e31b23!important;font-weight:800!important;}
 .crash-course-hero-btn:hover{background:#bd1018!important;border-color:#bd1018!important;}
 @media(max-width:600px){.crash-batch-notice{font-size:12px;gap:7px;padding:10px;}.crash-course-hero-btn{width:100%;text-align:center;}}
+
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
 
 </style>
 <style id="diwali-seasonal-theme">
@@ -3441,11 +4071,191 @@ a[data-home-link="true"]{cursor:pointer}
   .diwali-theme .diwali-greeting { min-height:48px; font-size:11px; gap:3px; padding:6px 8px; }
   .diwali-theme .diwali-ticker { font-size:10px; }
 }
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
 </style>
 <style id="diwali-fireworks-styles">
 /* Lightweight festive fireworks layer; transparent and non-interactive. */
 #diwaliFireworksCanvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:99990;opacity:.92;mix-blend-mode:screen}
 @media(max-width:600px){#diwaliFireworksCanvas{opacity:.82}}
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
 </style>
 <style id="diwali-welcome-styles">
 .diwali-welcome{position:fixed;inset:0;z-index:1000000;display:flex;align-items:center;justify-content:center;padding:20px;background:radial-gradient(ellipse at center,rgba(18,38,79,.82),rgba(3,9,25,.94));backdrop-filter:blur(7px);animation:diwaliOverlayIn .45s ease-out both}
@@ -3463,6 +4273,96 @@ a[data-home-link="true"]{cursor:pointer}
 @keyframes diwaliOverlayIn{from{opacity:0}to{opacity:1}}@keyframes diwaliCardIn{from{opacity:0;transform:translateY(22px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}@keyframes diwaliGlow{from{transform:scale(.85);opacity:.12}to{transform:scale(1.2);opacity:.28}}@keyframes diwaliFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}@keyframes diwaliCrackers{0%,100%{transform:scale(1);filter:drop-shadow(0 0 0 rgba(255,204,85,0))}50%{transform:scale(1.07);filter:drop-shadow(0 0 13px rgba(255,204,85,.65))}}@keyframes diwaliSpark{0%,100%{transform:scale(.75) rotate(0);opacity:.45}50%{transform:scale(1.2) rotate(25deg);opacity:1}}
 @media(max-width:480px){.diwali-welcome-card{padding:29px 16px 23px;border-radius:22px}.welcome-firework-one{left:12px;top:18px}.welcome-firework-two{right:14px;top:45px}}
 @media(prefers-reduced-motion:reduce){.diwali-welcome,.diwali-welcome-card,.welcome-diyas,.welcome-crackers,.welcome-firework{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
 </style>
 <style id="diwali-hero-headline-enhancement">
 /* Premium Diwali treatment for the Classes 9–12 headline */
@@ -3526,6 +4426,96 @@ a[data-home-link="true"]{cursor:pointer}
   .hero-main-content .hybrid-line::before,
   .hero-main-content .hybrid-line::after{animation:none}
 }
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
 </style>
 <!-- CBSE crash course page-specific styles -->
 <style>
@@ -4524,9 +5514,648 @@ footer{
   .syllabus-units{grid-template-columns:1fr}
 }
 
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
 </style>
+<style id="diwali-chhath-premium-landing">
+/* Diwali + Chhath seasonal landing page: festive, dark, responsive */
+body{background:#080b12!important;color:#f7f4eb}
+header{background:rgba(8,11,18,.96)!important;border-bottom:1px solid rgba(255,190,70,.25)!important;backdrop-filter:blur(14px)}
+header .nav-links a,header .brand{color:#f7f4eb!important}
+.diwali-greeting{display:flex!important;background:#10131b!important;border-bottom:1px solid #a96b18!important;color:#ffe6a3!important}
+.diwali-theme .diwali-greeting{display:flex!important}
+.course-page-banner{display:none!important}
+.landing-hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(32px,5vw,68px) 0 58px!important;background:#080b12!important;color:#f7f4eb!important}
+.landing-hero:before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 15% 18%,rgba(255,143,31,.13),transparent 34%),radial-gradient(ellipse at 88% 12%,rgba(255,205,87,.11),transparent 30%),linear-gradient(180deg,rgba(8,11,18,.25),#080b12 92%);pointer-events:none}
+.landing-hero:after{content:"🪔";position:absolute;z-index:-1;right:4%;bottom:2%;font-size:clamp(90px,16vw,210px);opacity:.11;filter:drop-shadow(0 0 22px #ffad36);animation:festival-lamp 3s ease-in-out infinite alternate;pointer-events:none}
+.landing-grid{position:relative;z-index:1;align-items:center!important;gap:clamp(22px,4vw,56px)!important}
+.landing-copy{padding:20px 8px 22px 0!important}
+.landing-badge{background:#1a1711!important;border:1px solid rgba(255,194,78,.55)!important;color:#ffd875!important;letter-spacing:.09em}
+.landing-copy h1{color:#fff8e9!important;font-size:clamp(38px,5.2vw,70px)!important;line-height:1.02!important;text-shadow:0 5px 28px rgba(0,0,0,.35)}
+.landing-copy h1 span{color:#ffc65b!important;text-shadow:0 0 24px rgba(255,174,51,.14)}
+.landing-copy .landing-lead{color:#c4c6ce!important;font-size:clamp(15px,1.4vw,18px)!important;line-height:1.8}
+.landing-point{background:rgba(20,23,32,.92)!important;border-color:rgba(255,201,105,.17)!important;box-shadow:0 12px 30px rgba(0,0,0,.22)!important;color:#fff8e9!important;transition:transform .25s ease,border-color .25s ease}
+.landing-point:hover{transform:translateY(-3px);border-color:rgba(255,201,105,.55)!important}
+.landing-point b{color:#fff8e9!important}.landing-point small{color:#b8bbc5!important}
+.landing-timing{border-left-color:#ffbd4a!important;background:rgba(35,25,15,.9)!important;color:#e9d9b9!important;border-top:1px solid rgba(255,189,74,.15);border-right:1px solid rgba(255,189,74,.15);border-bottom:1px solid rgba(255,189,74,.15)}
+.landing-timing strong{color:#ffd36b}
+.landing-form-card{background:#11151e!important;border-color:rgba(255,195,89,.28)!important;box-shadow:0 24px 80px rgba(0,0,0,.48),0 0 36px rgba(255,166,51,.06)!important}
+.landing-form-head{background:#17140f!important;border-bottom:1px solid rgba(255,190,70,.25)}
+.landing-form-head .eyeline{color:#ffd36b!important}.landing-form-head h2{color:#fff8e9}.landing-form-head p{color:#c5c1b8!important}
+.landing-form-body{background:#fff!important}.landing-form-foot{background:#11151e!important;color:#d5d1c7!important;border-color:#2b2b30!important}.landing-form-foot a{color:#ffd36b!important}
+.festival-countdown{margin:24px 0 22px;padding:17px 16px 15px;border:1px solid rgba(255,196,86,.45);border-radius:18px;background:linear-gradient(135deg,rgba(38,26,13,.94),rgba(17,20,28,.97));box-shadow:0 10px 35px rgba(0,0,0,.22),inset 0 0 24px rgba(255,180,60,.035);max-width:560px}
+.festival-countdown-label{display:flex;align-items:center;gap:8px;color:#ffda85;font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase}
+.festival-countdown-title{margin:7px 0 12px;color:#fff8e9;font-size:clamp(19px,2.2vw,25px);font-weight:850;line-height:1.2}
+.festival-countdown-title span{color:#ffc65b}
+.festival-timer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.festival-time-box{padding:10px 4px 8px;text-align:center;border:1px solid rgba(255,207,111,.19);border-radius:11px;background:rgba(255,255,255,.035)}
+.festival-time-box strong{display:block;font-size:clamp(22px,3vw,32px);line-height:1.1;color:#ffd36b;font-variant-numeric:tabular-nums}
+.festival-time-box span{display:block;margin-top:5px;color:#c7c2b6;font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.festival-countdown-note{margin-top:11px;color:#b9b6b0;font-size:11px;line-height:1.5}
+.festival-chhath-note{display:inline-flex;align-items:center;gap:8px;margin-top:13px;padding:8px 12px;border-radius:999px;border:1px solid rgba(255,190,70,.25);background:rgba(255,190,70,.06);color:#f5dca7;font-size:11px;font-weight:750}
+.festival-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:15px;padding:13px 19px;border-radius:12px;background:#ffc65b;color:#17110a!important;font-weight:900;text-decoration:none;box-shadow:0 6px 22px rgba(255,177,55,.17);transition:transform .2s ease,box-shadow .2s ease}
+.festival-cta:hover{transform:translateY(-2px);box-shadow:0 9px 28px rgba(255,177,55,.3)}
+#diwaliFireworksCanvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:100;opacity:.68;mix-blend-mode:screen}
+.diwali-welcome-card{background:#10131b!important;border-color:#f0bd57!important}
+.diwali-welcome-card h2{font-size:clamp(39px,9vw,62px);line-height:1.08;font-weight:900;color:#ffd166;margin:7px 0 4px}
+.landing-syllabus{background:#0d1119!important;color:#f7f4eb!important;border-color:#292b31!important}
+.landing-syllabus-head h2,.syllabus-unit h3{color:#fff8e9!important}.syllabus-unit{background:#131822!important;border-color:#2b2d34!important}.syllabus-unit ul{color:#c4c7cf!important}
+@keyframes festival-lamp{from{transform:translateY(0) rotate(-2deg);filter:drop-shadow(0 0 12px rgba(255,180,55,.16))}to{transform:translateY(-8px) rotate(2deg);filter:drop-shadow(0 0 28px rgba(255,180,55,.4))}}
+@media(max-width:850px){.landing-copy{padding-top:4px!important}.festival-countdown{max-width:none}.landing-hero:after{right:-2%;bottom:5%;font-size:130px;opacity:.08}}
+@media(max-width:480px){.festival-countdown{padding:14px 11px}.festival-timer{gap:5px}.festival-time-box{padding:9px 2px}.festival-time-box strong{font-size:24px}.festival-time-box span{font-size:8px}.festival-chhath-note{font-size:10px}.landing-copy h1{letter-spacing:-1px!important}}
+@media(prefers-reduced-motion:reduce){.landing-hero:after,.landing-point,.festival-cta{animation:none!important;transition:none!important}}
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
+</style>
+<style id="rp-smooth-festival-enhancements">
+  html{scroll-behavior:smooth}
+  .rp-video-section{padding:clamp(42px,6vw,78px) 0;background:#080d18;color:#fff;text-align:center;overflow:hidden}
+  .rp-video-heading{max-width:780px;margin:0 auto 26px}
+  .rp-video-kicker{display:inline-block;color:#ffdc76;font-size:11px;font-weight:950;letter-spacing:.22em;padding:8px 13px;border:1px solid rgba(255,220,118,.45);border-radius:999px;margin-bottom:12px}
+  .rp-video-heading h2{font-size:clamp(27px,4.4vw,46px);line-height:1.12;color:#fff;margin:0 0 12px;animation:rpTextRise .8s ease both}
+  .rp-video-heading h2 span{color:#62c7ff;animation:rpColorPulse 4s ease-in-out infinite}
+  .rp-video-heading p{color:#c5d2e5;font-size:15px;line-height:1.7;animation:rpTextRise 1s ease both}
+  .rp-video-frame{width:min(100%,760px);aspect-ratio:16/9;margin:0 auto;border:2px solid rgba(98,199,255,.7);border-radius:20px;overflow:hidden;background:#000;box-shadow:0 0 0 7px rgba(98,199,255,.07),0 18px 55px rgba(0,0,0,.4);animation:rpVideoFloat 5s ease-in-out infinite}
+  .rp-video-frame iframe{width:100%;height:100%;display:block;border:0}
+  .rp-video-channel{display:inline-flex;align-items:center;justify-content:center;margin-top:20px;padding:12px 19px;border-radius:12px;background:#e62117;color:#fff;font-weight:900;text-decoration:none;transition:transform .25s ease,box-shadow .25s ease}
+  .rp-video-channel:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(230,33,23,.3)}
+  .rpst-head h2,.rpst-kicker,.landing-syllabus-head h2,.landing-syllabus-head>span{transition:color .35s ease}
+  .rpst-head h2{animation:rpTextRise .8s ease both}
+  .rpst-kicker{color:#147ac0!important}
+  .rpst-head h2:hover,.landing-syllabus-head h2:hover{color:#087fc1}
+  .rpst-section .rpst-head h2,.rpst-feature h3,.crash-subject h3{color:#0b5e9b;transition:color .3s ease}
+  .rpst-feature:hover h3,.crash-subject:hover h3{color:#e02b3b}
+  .crash-schedule-card .big{animation:rpColorPulse 4.5s ease-in-out infinite}
+  .landing-copy h1{animation:rpTextRise .75s ease both}
+  .landing-copy h1 span{background:linear-gradient(90deg,#df2436,#f59e0b,#087fc1,#df2436);background-size:240% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rpTextColor 7s linear infinite}
+  .landing-badge{animation:rpSoftGlow 3.5s ease-in-out infinite}
+  .landing-point{transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease}
+  .landing-point:hover{transform:translateY(-4px);border-color:#62c7ff;box-shadow:0 12px 26px rgba(8,127,193,.12)}
+  .landing-point b{color:#0b5e9b}
+  .landing-syllabus-head>span{color:#087fc1;background:#e5f6ff;border:1px solid #a7e4ff;padding:7px 12px;border-radius:999px;font-weight:900}
+  .festival-countdown-title{animation:rpTextRise .7s ease both}
+  .festival-cta{transition:transform .25s ease,box-shadow .25s ease}
+  .festival-cta:hover{transform:translateY(-3px);box-shadow:0 10px 25px rgba(245,158,11,.2)}
+  a[href^="tel:"],a[href*="wa.me"]{font-weight:800}
+  @keyframes rpTextRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes rpTextColor{0%{background-position:0% center}100%{background-position:240% center}}
+  @keyframes rpColorPulse{0%,100%{filter:saturate(1);text-shadow:0 0 0 transparent}50%{filter:saturate(1.25);text-shadow:0 0 18px rgba(98,199,255,.18)}}
+  @keyframes rpSoftGlow{0%,100%{box-shadow:0 0 0 rgba(98,199,255,0)}50%{box-shadow:0 0 18px rgba(98,199,255,.18)}}
+  @keyframes rpVideoFloat{0%,100%{box-shadow:0 0 0 7px rgba(98,199,255,.07),0 18px 55px rgba(0,0,0,.4)}50%{box-shadow:0 0 0 9px rgba(98,199,255,.11),0 22px 62px rgba(0,0,0,.48)}}
+  @media(max-width:600px){.rp-video-section{padding:42px 0}.rp-video-frame{border-radius:13px}.rp-video-heading p{font-size:14px}.rp-video-channel{margin-top:16px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
+</style>
+<style>
+/* Diwali Mahotsav visual refresh */
+:root { --diwali-violet:#3100b8; --diwali-purple:#5c10ef; --diwali-pink:#ff3eaa; --diwali-gold:#ffd95a; }
+body { background:#2d00a8; }
+.course-page-banner { display:none !important; }
+.rp-video-section {
+  position:relative; isolation:isolate; overflow:hidden;
+  padding:clamp(24px,4vw,44px) 0 clamp(34px,5vw,56px) !important;
+  color:#fff !important; text-align:center;
+  background-color:#3900c9 !important;
+  background-image:
+    radial-gradient(circle at 8% 24%,rgba(255,217,90,.28) 0 2px,transparent 4px),
+    radial-gradient(circle at 91% 19%,rgba(255,62,170,.5) 0 3px,transparent 6px),
+    radial-gradient(circle at 16% 80%,rgba(255,217,90,.25) 0 3px,transparent 7px),
+    radial-gradient(circle at 83% 72%,rgba(255,255,255,.18) 0 2px,transparent 5px) !important;
+}
+.rp-video-section:before {
+ content:"✦  ✺  ✨  ✷  ✦  🪔  ✺  ✨  ✷  ✦";
+ position:absolute; inset:8px 0 auto; z-index:-1; pointer-events:none;
+ color:#ffd95a; font-size:clamp(20px,3vw,38px); letter-spacing:clamp(8px,3vw,36px);
+ opacity:.72; white-space:nowrap; animation:diwaliSparkle 8s ease-in-out infinite alternate;
+}
+.rp-video-section:after {
+ content:"🪔"; position:absolute; right:5%; bottom:8px; font-size:clamp(42px,7vw,86px);
+ opacity:.55; z-index:-1; animation:diwaliFloat 4s ease-in-out infinite;
+}
+.rp-video-heading h2, .rp-video-heading p { color:#fff !important; }
+.rp-video-heading h2 span { color:#ffe45e !important; }
+.rp-video-kicker { color:#fff1a8 !important; border-color:rgba(255,224,91,.7) !important; background:rgba(255,255,255,.08); }
+.rp-video-section iframe, .rp-video-section .video-frame {
+ border:2px solid rgba(255,221,91,.9) !important; border-radius:18px !important;
+ box-shadow:0 16px 45px rgba(14,0,68,.4),0 0 25px rgba(255,62,170,.25);
+}
+.landing-hero {
+ position:relative; isolation:isolate; overflow:hidden;
+ background-color:#4a0be2 !important;
+ background-image:
+   radial-gradient(circle at 12% 20%,rgba(255,62,170,.35) 0 5px,transparent 7px),
+   radial-gradient(circle at 88% 18%,rgba(255,217,90,.45) 0 3px,transparent 7px),
+   radial-gradient(circle at 77% 82%,rgba(255,255,255,.12) 0 2px,transparent 5px) !important;
+ color:#fff !important;
+}
+.landing-hero:before {
+ content:"✺  ✨  ✦  🎆  ✧  ✺  ✨  ✦";
+ position:absolute; z-index:-1; top:12px; left:0; right:0; text-align:center;
+ color:#ffd95a; font-size:clamp(18px,3vw,34px); letter-spacing:clamp(6px,2vw,24px);
+ opacity:.68; pointer-events:none; animation:diwaliSparkle 7s ease-in-out infinite alternate;
+}
+.landing-copy h1, .landing-copy p, .landing-copy .landing-badge { color:#fff !important; }
+.landing-copy h1 span { color:#ffe35d !important; }
+.landing-badge { background:rgba(255,255,255,.12) !important; border:1px solid rgba(255,255,255,.3); }
+.landing-hero .landing-form, .landing-hero .form-card, .landing-hero form {
+ border-radius:18px;
+}
+.batch-schedule, .rpst-section, .landing-syllabus, .rpst-bottom-cta { position:relative; }
+.rpst-head h2, .rpst-section h2 { animation:diwaliTextIn .8s ease both; }
+.rpst-kicker { color:#b32dff !important; }
+@keyframes diwaliSparkle { from { transform:translateY(0); opacity:.48; } to { transform:translateY(8px); opacity:.95; } }
+@keyframes diwaliFloat { 0%,100% { transform:translateY(0) rotate(-4deg); } 50% { transform:translateY(-10px) rotate(4deg); } }
+@keyframes diwaliTextIn { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+@media (max-width:700px) {
+ .rp-video-section { padding-top:28px !important; }
+ .rp-video-section:before { letter-spacing:7px; font-size:18px; }
+ .landing-hero { padding-top:28px !important; }
+}
+@media (prefers-reduced-motion:reduce) {
+ .rp-video-section:before, .rp-video-section:after, .landing-hero:before,
+ .rpst-head h2, .rpst-section h2 { animation:none !important; }
+}
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
+</style>
+<style id="rp-course-split-final">
+.rp-video-section{background:#3900c9!important;text-align:left!important;padding:clamp(18px,3vw,34px) 0 46px!important}
+.rp-top-countdown{max-width:900px;margin:0 auto 25px!important;text-align:center;border-color:rgba(255,230,110,.8)!important;background:linear-gradient(120deg,rgba(67,0,185,.96),rgba(117,15,236,.94),rgba(64,0,180,.96))!important;box-shadow:0 10px 36px rgba(20,0,70,.35),0 0 28px rgba(255,62,170,.16)!important}
+.rp-course-split{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(320px,.88fr);align-items:stretch;gap:clamp(20px,3vw,36px);max-width:1120px;margin:0 auto;position:relative;z-index:1}
+.rp-course-video-col{min-width:0;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.rp-course-video-col .rp-video-frame{width:100%;max-width:none;margin:0;aspect-ratio:16/9;border:2px solid #ffe45e!important;border-radius:18px!important;box-shadow:0 16px 45px rgba(14,0,68,.4),0 0 25px rgba(255,62,170,.25);background:#10052e}
+.rp-course-video-col .rp-video-channel{margin-top:15px;align-self:center}
+.rp-course-video-col iframe{width:100%;height:100%;display:block;border:0}
+.rp-course-video-col .rp-video-frame:after{content:none}
+.rp-course-video-col .rp-video-frame iframe{border-radius:15px}
+.rp-course-video-col .rp-video-frame{overflow:hidden}
+.rp-course-video-col .rp-video-channel{background:#ff3eaa;color:#fff;box-shadow:0 8px 24px rgba(20,0,70,.25)}
+.rp-course-offer{min-width:0;padding:clamp(22px,3vw,34px);border:1px solid rgba(255,227,93,.8);border-radius:22px;background:linear-gradient(155deg,rgba(42,0,110,.96),rgba(79,0,172,.96) 58%,rgba(111,0,155,.94));box-shadow:0 18px 48px rgba(19,0,61,.34);color:#fff;animation:diwaliTextIn .75s ease both}
+.rp-offer-kicker{display:inline-block;padding:7px 10px;border:1px solid rgba(255,225,94,.45);border-radius:999px;color:#ffe45e;font-size:10px;font-weight:900;letter-spacing:.09em}
+.rp-course-offer h2{margin:17px 0 8px;color:#fff;font-size:clamp(27px,3.1vw,39px);font-weight:900;line-height:1.12;letter-spacing:-.04em}
+.rp-course-offer h2 span{color:#ffe45e;display:block;animation:rpOfferGlow 3.5s ease-in-out infinite}
+.rp-offer-lead{margin:0 0 15px;color:#f2eaff;font-size:14px;line-height:1.6}
+.rp-offer-price{display:flex;align-items:baseline;gap:8px;margin:12px 0 16px;color:#fff}
+.rp-offer-price strong{font-size:clamp(42px,5vw,60px);line-height:1;font-weight:950;color:#ffe45e;letter-spacing:-.05em}
+.rp-offer-price span{font-size:16px;color:#fff;font-weight:750}
+.rp-offer-features{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:11px}
+.rp-offer-features li{display:flex;gap:10px;align-items:flex-start;color:#fff;font-size:14px;line-height:1.45}
+.rp-offer-features li span{flex:0 0 21px;width:21px;height:21px;display:grid;place-items:center;border-radius:50%;background:#ffe45e;color:#4a087d;font-weight:950;font-size:12px}
+.rp-offer-cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:14px 18px;border-radius:12px;background:#ffe45e;color:#35007e;text-decoration:none;font-size:15px;font-weight:950;box-shadow:0 8px 24px rgba(255,218,65,.22);transition:transform .25s ease,box-shadow .25s ease}
+.rp-offer-cta:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(255,218,65,.32)}
+.rp-offer-start{margin-top:14px;text-align:center;color:#f4e9ff;font-size:12px}.rp-offer-start strong{color:#ffe45e}
+@keyframes rpOfferGlow{0%,100%{text-shadow:0 0 0 rgba(255,228,94,0)}50%{text-shadow:0 0 18px rgba(255,228,94,.3)}}
+@media(max-width:800px){.rp-course-split{grid-template-columns:1fr;max-width:650px}.rp-course-offer{order:2}.rp-course-video-col{order:1}.rp-course-offer h2{font-size:clamp(29px,7vw,38px)}.rp-top-countdown{margin-bottom:20px!important}}
+@media(max-width:480px){.rp-course-offer{padding:21px 18px;border-radius:17px}.rp-offer-features{gap:9px}.rp-offer-features li{font-size:13px}.rp-top-countdown .festival-countdown-title{font-size:19px}.rp-course-video-col .rp-video-frame{border-radius:13px!important}}
+@media(prefers-reduced-motion:reduce){.rp-course-offer,.rp-course-offer h2 span{animation:none!important}}
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
+</style>
+
 </head>
 <body>
+<canvas aria-hidden="true" id="diwaliFireworksCanvas"></canvas>
 <div aria-label="Happy Diwali welcome" aria-modal="true" class="diwali-welcome" id="diwaliWelcome" role="dialog" style="display:none">
 <div class="diwali-welcome-card">
 <div class="welcome-firework welcome-firework-one">✺</div><div class="welcome-firework welcome-firework-two">✦</div>
@@ -4614,7 +6243,7 @@ footer{
 </div>
 </div>
 <a href="../about.html">About Us</a>
-<a href="#registration-form" class="desktop-join-batch">Join Batch</a>
+<a class="desktop-join-batch" href="#registration-form">Join Batch</a>
 <a class="nav-cta" href="../contact.html">Contact Us</a>
 </nav>
 <button aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu" class="menu-toggle" type="button">
@@ -4635,7 +6264,7 @@ footer{
 <details class="mobile-nav-dropdown">
 <summary>Courses <span>⌄</span></summary>
 <div class="mobile-submenu">
-<a href="../courses/courses.html" class="mobile-all-courses">All Courses</a>
+<a class="mobile-all-courses" href="../courses/courses.html">All Courses</a>
 <div class="mobile-subtitle">JEE</div>
 <a href="../courses/jee-11.html">Class 11th</a>
 <a href="../courses/jee-12.html">Class 12th</a>
@@ -4655,7 +6284,45 @@ footer{
 <section aria-label="CBSE Class 10 Science Crash Course 2027" class="course-page-banner">
 <img alt="CBSE Class 10 Science Crash Course 2027 — batch starts 1 November 2026" src="cbse-science.png"/>
 </section>
-<section class="landing-hero" id="registration-form">
+<section aria-label="Diwali Mahotsav Class 10 Science Crash Course" class="rp-video-section">
+<div class="container">
+<div class="festival-countdown rp-top-countdown" aria-label="Countdown to Diwali on 8 November 2026">
+<div class="festival-countdown-label">🪔 DIWALI MAHOTSAV · 2026</div>
+<div class="festival-countdown-title">Diwali Celebration Starts In <span id="diwaliCountdownHeadline">countdown loading…</span></div>
+<div class="festival-timer" role="timer" aria-live="polite">
+<div class="festival-time-box"><strong id="diwaliDays">00</strong><span>Days</span></div>
+<div class="festival-time-box"><strong id="diwaliHours">00</strong><span>Hours</span></div>
+<div class="festival-time-box"><strong id="diwaliMinutes">00</strong><span>Minutes</span></div>
+<div class="festival-time-box"><strong id="diwaliSeconds">00</strong><span>Seconds</span></div>
+</div>
+<div class="festival-countdown-note" id="diwaliCountdownNote">Countdown to 8 November 2026 · Celebrate Diwali with learning and board-exam preparation.</div>
+<div class="festival-chhath-note">🌅 दीपावली की रौनक · छठ महापर्व की आस्था</div>
+</div>
+<div class="rp-course-split">
+<div class="rp-course-video-col">
+<div class="rp-video-frame">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" referrerpolicy="origin" src="https://www.youtube.com/embed?listType=user_uploads&amp;list=RANJANPHYSICS" title="RANJAN'S PHYSICS YouTube videos"></iframe>
+</div>
+<a class="rp-video-channel" href="https://www.youtube.com/@RANJANPHYSICS" rel="noopener noreferrer" target="_blank">▶ Visit YouTube Channel</a>
+</div>
+<div class="rp-course-offer">
+<div class="rp-offer-kicker">✨ CBSE CLASS 10 · BOARD EXAM 2027</div>
+<h2>Science <span>Crash Course 2027</span></h2>
+<p class="rp-offer-lead">Smart preparation for your Class 10 Science Board Exam.</p>
+<div class="rp-offer-price"><strong>₹199</strong><span>/ month</span></div>
+<ul class="rp-offer-features">
+<li><span>✓</span> 90-minute classes, Monday to Friday</li>
+<li><span>✓</span> Weekly test every Saturday</li>
+<li><span>✓</span> Physics, Chemistry &amp; Biology</li>
+<li><span>✓</span> Board-focused concepts and revision</li>
+<li><span>✓</span> Online classes on Google Meet</li>
+</ul>
+<a class="rp-offer-cta" href="#registration-form">Join Crash Course <span aria-hidden="true">↗</span></a>
+<div class="rp-offer-start">📅 New batch starts <strong>1 November 2026</strong></div>
+</div>
+</div>
+</div>
+</section><section class="landing-hero" id="registration-form">
 <div class="container landing-grid">
 <div class="landing-copy">
 <div class="landing-badge">CBSE CLASS 10 · 2027 BOARD EXAM</div>
@@ -4668,7 +6335,6 @@ footer{
 <div class="landing-point"><span>🔬</span><div><b>Physics · Chemistry · Biology</b><small>Class 10 Science</small></div></div>
 </div>
 <div class="landing-timing"><strong>Admissions Open</strong><br/>Fill in the registration form to express your interest. Exact class and test timings will be shared by the institute.</div>
-
 </div>
 <div class="landing-form-card">
 <div class="landing-form-head">
@@ -4681,10 +6347,12 @@ footer{
 <iframe loading="lazy" src="https://docs.google.com/forms/d/e/1FAIpQLSeY1etMiqHfDVMov0uFR3z9fGx8y9hTLKwqJ4pCFLrMj9eIaQ/viewform?embedded=true" title="CBSE Crash Course Registration Form"></iframe>
 </div>
 </div>
-<div class="landing-form-foot">Need help? Call / WhatsApp <a href="https://wa.me/919112257077">9112257077</a></div>
+<div class="landing-form-foot">Need help? Call / WhatsApp <a href="https://wa.me/919122557077">9122557077</a></div>
 </div>
 </div>
-</section><section aria-labelledby="unit-syllabus-title" class="landing-syllabus">
+</section>
+
+<section aria-labelledby="unit-syllabus-title" class="landing-syllabus">
 <div class="landing-syllabus-head">
 <h2 id="unit-syllabus-title">Unit-wise Syllabus</h2>
 <span>CLASS 10 SCIENCE</span>
@@ -4890,7 +6558,7 @@ Social
 <a href="#location">
 Location
 </a>
-<a href="tel:+919112257077">
+<a href="tel:+919122557077">
 Call
 </a>
 </div>
@@ -4904,12 +6572,12 @@ Ranjan's Physics. All Rights Reserved.
 </div>
 </footer>
 <div class="floating">
-<a aria-label="Call" class="float-btn" href="tel:+919112257077">
+<a aria-label="Call" class="float-btn" href="tel:+919122557077">
 
 ☎
 
 </a>
-<a aria-label="WhatsApp" class="float-btn" href="https://wa.me/919112257077" rel="noopener" target="_blank">
+<a aria-label="WhatsApp" class="float-btn" href="https://wa.me/919122557077" rel="noopener" target="_blank">
 <svg viewbox="0 0 24 24">
 <path d="M20.5 3.5A11.9 11.9 0 0 0 12 0 12 12 0 0 0 1.6 18.2L0 24l5.9-1.5A12 12 0 0 0 24 12c0-3.2-1.2-6.2-3.5-8.5zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21.8zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-1.6-.8-2.7-1.4-3.8-3.2-.3-.5.3-.5.8-1.7.1-.3.1-.5 0-.7-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.6s1.2 3 1.4 3.2c.2.2 2.4 3.7 5.8 5.1.8.3 1.5.5 2 .6.8.1 1.6.1 2.2-.1.7-.2 1.8-.7 2-1.4.2-.7.2-1.3.1-1.4z"></path>
 </svg>
@@ -4961,6 +6629,96 @@ Ranjan's Physics. All Rights Reserved.
 }
 
 .crash-batch-platform{display:block; margin-top:8px; color:#26344d; font-size:clamp(14px,1.2vw,18px); font-weight:600;}
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
 </style>
 <script>
 
@@ -5042,7 +6800,7 @@ message || "Admission enquiry"
 
 
 window.open(
-"https://wa.me/919112257077?text=" +
+"https://wa.me/919122557077?text=" +
 text,
 "_blank"
 );
@@ -5087,10 +6845,197 @@ document.addEventListener("DOMContentLoaded",function(){
   }
 });
 </script>
+<script id="diwali-chhath-interactions">
+(function(){
+  // Countdown target: Diwali, 8 November 2026 at midnight, local browser time.
+  var target = new Date(2026, 10, 8, 0, 0, 0).getTime();
+  var $ = function(id){ return document.getElementById(id); };
+  function updateCountdown(){
+    var remaining = target - Date.now();
+    if(remaining <= 0){
+      ['diwaliDays','diwaliHours','diwaliMinutes','diwaliSeconds'].forEach(function(id){if($(id))$(id).textContent='00';});
+      if($('diwaliCountdownHeadline'))$('diwaliCountdownHeadline').textContent='It’s Diwali!';
+      if($('diwaliCountdownNote'))$('diwaliCountdownNote').textContent='Happy Diwali! दीपावली की हार्दिक शुभकामनाएँ — रोशनी, ज्ञान और सफलता.';
+      return;
+    }
+    var days=Math.floor(remaining/86400000); remaining%=86400000;
+    var hours=Math.floor(remaining/3600000); remaining%=3600000;
+    var minutes=Math.floor(remaining/60000); remaining%=60000;
+    var seconds=Math.floor(remaining/1000);
+    [['diwaliDays',days],['diwaliHours',hours],['diwaliMinutes',minutes],['diwaliSeconds',seconds]].forEach(function(pair){if($(pair[0]))$(pair[0]).textContent=String(pair[1]).padStart(2,'0');});
+    if($('diwaliCountdownHeadline'))$('diwaliCountdownHeadline').textContent=days+' days to go';
+  }
+  updateCountdown(); window.setInterval(updateCountdown,1000);
+  // Small canvas fireworks: subtle, decorative and click-through.
+  var canvas=$('diwaliFireworksCanvas'); if(!canvas)return;
+  var ctx=canvas.getContext('2d'); if(!ctx)return;
+  var w=0,h=0,dpr=Math.min(window.devicePixelRatio||1,1.5),bursts=[],lastLaunch=0;
+  function resize(){w=window.innerWidth;h=window.innerHeight;canvas.width=Math.floor(w*dpr);canvas.height=Math.floor(h*dpr);canvas.style.width=w+'px';canvas.style.height=h+'px';ctx.setTransform(dpr,0,0,dpr,0,0);}
+  function launch(){var x=Math.random()*w,y=Math.random()*h*.48+25,hue=[35,43,190,205][Math.floor(Math.random()*4)],parts=[];for(var i=0;i<38;i++){var a=Math.PI*2*i/38+Math.random()*.08,s=1+Math.random()*2.8;parts.push({x:x,y:y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:45+Math.random()*30,max:75,r:1+Math.random()*1.6});}bursts.push({hue:hue,parts:parts});}
+  var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function frame(t){if(!w||!h)resize();ctx.clearRect(0,0,w,h);if(!reduced&&t-lastLaunch>1150){launch();lastLaunch=t;}bursts.forEach(function(b){b.parts.forEach(function(p){if(p.life<=0)return;p.x+=p.vx;p.y+=p.vy;p.vy+=.025;p.vx*=.992;p.life--;ctx.globalAlpha=Math.max(0,p.life/p.max)*.8;ctx.fillStyle='hsl('+b.hue+',95%,70%)';ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill();});});ctx.globalAlpha=1;bursts=bursts.filter(function(b){return b.parts.some(function(p){return p.life>0;});});if(bursts.length>7)bursts.shift();if(!reduced)requestAnimationFrame(frame);}
+  resize();window.addEventListener('resize',resize,{passive:true});if(!reduced)requestAnimationFrame(frame);
+})();
+</script>
+
+<style id="rp-full-page-diwali-purple-theme">
+/* Extend the approved purple Diwali hero styling consistently across the whole page. */
+:root{--rp-diwali-purple:#3900c9;--rp-diwali-violet:#6500e8;--rp-diwali-pink:#ff3eaa;--rp-diwali-gold:#ffe45e;--rp-diwali-ink:#23005e}
+html{scroll-behavior:smooth}
+body{background:#280078!important;color:#fff}
+main, .main-content, .page-content{background:transparent}
+.course-page-banner{background:linear-gradient(135deg,#3900c9,#6500e8 58%,#a000b9)!important;color:#fff!important}
+.rp-video-section,.landing-hero,.rpst-section,.rpst-bottom-cta,.landing-syllabus,.batch-schedule{background:linear-gradient(135deg,#3900c9 0%,#5d00dc 52%,#8100bd 100%)!important;color:#fff!important}
+.rp-video-section,.landing-hero,.rpst-section,.rpst-bottom-cta{position:relative;isolation:isolate;overflow:hidden}
+.rp-video-section:before,.landing-hero:before,.rpst-section:before,.rpst-bottom-cta:before{pointer-events:none}
+.rpst-section.alt{background:linear-gradient(135deg,#4b00c9,#7300d8 65%,#a000ad)!important}
+.landing-syllabus{border:1px solid rgba(255,228,94,.7)!important;box-shadow:0 16px 42px rgba(16,0,55,.28)!important;border-radius:20px!important}
+.rpst-section h1,.rpst-section h2,.rpst-section h3,.landing-syllabus h2,.landing-syllabus h3,.batch-schedule h2,.batch-schedule h3{color:#fff!important}
+.rpst-section p,.rpst-section li,.rpst-bottom-cta p,.landing-syllabus p{color:#f4eaff}
+.landing-syllabus-head p,.rpst-head p{color:#eee2ff!important}
+.landing-syllabus .syllabus-card,.landing-syllabus .unit-card,.landing-syllabus .chapter-card,.rpst-section .feature-card,.rpst-section .info-card,.rpst-section .schedule-card{background:rgba(37,0,91,.55)!important;color:#fff!important;border:1px solid rgba(255,228,94,.32)!important;box-shadow:0 10px 25px rgba(17,0,55,.2)!important}
+.landing-syllabus .syllabus-card h3,.landing-syllabus .unit-card h3,.landing-syllabus .chapter-card h3{color:#ffe45e!important}
+.landing-syllabus .syllabus-card p,.landing-syllabus .unit-card p,.landing-syllabus .chapter-card p{color:#f4eaff!important}
+.landing-point{background:rgba(34,0,87,.64)!important;border-color:rgba(255,228,94,.4)!important;color:#fff!important;box-shadow:0 8px 22px rgba(17,0,55,.18)!important}
+.landing-point b,.landing-point small{color:#fff!important}
+.landing-timing{background:rgba(255,228,94,.13)!important;border-left-color:#ffe45e!important;color:#fff!important}
+.landing-form-card{background:#2d006f!important;border:1px solid rgba(255,228,94,.75)!important;box-shadow:0 18px 44px rgba(15,0,53,.32)!important}
+.landing-form-head{background:linear-gradient(120deg,#2c006c,#5600b9)!important;border-bottom:1px solid rgba(255,228,94,.45)}
+.landing-form-head h2,.landing-form-head p{color:#fff!important}
+.landing-form-head .eyeline{color:#ffe45e!important}
+.landing-form-foot{background:#2d006f!important;color:#eee2ff!important;border-top-color:rgba(255,228,94,.25)!important}
+.landing-form-foot a{color:#ffe45e!important}
+/* Keep the embedded Google Form in a neat card; use an internal iframe scroll instead of a very tall page. */
+.landing-form-body{padding:8px 10px 0!important;overflow:hidden!important;background:#fff!important;border-radius:0 0 14px 14px}
+.landing-form-body .google-form-wrap{width:100%!important;max-width:100%!important;overflow:hidden!important}
+.landing-form-body iframe,.google-form-wrap iframe{display:block;width:100%!important;height:820px!important;min-height:0!important;max-height:820px!important;border:0!important;margin:0!important;background:#fff!important}
+.landing-form-foot{padding:12px 14px 16px!important}
+@media(max-width:850px){.landing-form-card{max-width:650px!important}.landing-form-body iframe,.google-form-wrap iframe{height:900px!important;max-height:900px!important;min-height:0!important}}
+@media(max-width:480px){.landing-form-body{padding:4px 5px 0!important}.landing-form-body iframe,.google-form-wrap iframe{height:820px!important;max-height:820px!important;min-height:0!important}.landing-syllabus{padding:15px!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
+</style>
+
+
+<style id="deep-diwali-rangoli-cartoon-upgrade">
+/* Deep, colourful Diwali artwork with readable content preserved */
+:root{--rangoli-gold:#ffd45c;--rangoli-pink:#ff70c8;--rangoli-cyan:#7cecff;--rangoli-ink:#211044}
+body{background-color:#3000a5!important}
+/* Deep rangoli motifs in both lower corners, visible throughout the page */
+body:before{content:"";position:fixed;left:-76px;bottom:-86px;top:auto;right:auto;width:240px;height:240px;z-index:0;pointer-events:none;border-radius:50%;opacity:.68;
+ background:repeating-conic-gradient(from 8deg, #ffcf4b 0deg 5deg, transparent 5deg 15deg, #ff55c8 15deg 20deg, transparent 20deg 30deg),radial-gradient(circle,#ffe9a3 0 5%,#ff5bc8 6% 10%,#5b14e8 11% 19%,#ffcf4b 20% 22%,transparent 23% 31%,#7cecff 32% 35%,transparent 36% 44%);box-shadow:0 0 30px #ff4dc7;animation:rangoli-turn 32s linear infinite}
+body:after{content:"✦  🪔  ✦";position:fixed;right:12px;bottom:18px;left:auto;top:auto;z-index:3;pointer-events:none;font-size:26px;letter-spacing:5px;color:#ffd45c;text-shadow:0 0 12px #ff7bcf;animation:rangoli-float 3s ease-in-out infinite alternate}
+@keyframes rangoli-turn{to{transform:rotate(360deg)}}
+@keyframes rangoli-float{from{transform:translateY(0) scale(.96);filter:drop-shadow(0 0 4px #ffcf4b)}to{transform:translateY(-9px) scale(1.05);filter:drop-shadow(0 0 14px #ff70c8)}}
+/* Floating cartoon-style festive stickers at the side of the whole page */
+.diwali-cartoon-rail{position:fixed;right:14px;top:38%;z-index:4;pointer-events:none;display:flex;flex-direction:column;gap:12px;align-items:center;filter:drop-shadow(0 5px 8px rgba(20,0,60,.35))}
+.diwali-cartoon-rail span{display:grid;place-items:center;width:48px;height:48px;border:2px solid rgba(255,220,106,.9);border-radius:50%;background:linear-gradient(145deg,#fff4b8,#ffb8ed);font-size:27px;animation:rangoli-float 2.5s ease-in-out infinite alternate}
+.diwali-cartoon-rail span:nth-child(2){animation-delay:.45s}.diwali-cartoon-rail span:nth-child(3){animation-delay:.9s}
+/* Final CTA gets a deeper rangoli stage and cartoon diya family */
+.rpst-bottom-cta{position:relative!important;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 120%,rgba(255,78,199,.5),transparent 45%),linear-gradient(125deg,#270078,#4c00d6 52%,#7d0bd0)!important;border-top:2px solid rgba(255,213,92,.6);border-bottom:2px solid rgba(255,213,92,.45)}
+.rpst-bottom-cta:before{content:"";position:absolute;z-index:-1;left:50%;bottom:-155px;transform:translateX(-50%);width:360px;height:360px;border-radius:50%;opacity:.7;background:repeating-conic-gradient(#ffd45c 0deg 4deg,transparent 4deg 12deg,#ff70c8 12deg 16deg,transparent 16deg 24deg),radial-gradient(circle,#fff0a0 0 4%,#ff5bc8 5% 10%,#5200ca 11% 19%,#ffd45c 20% 22%,transparent 23% 32%,#7cecff 33% 35%,transparent 36% 44%);animation:rangoli-turn 38s linear infinite}
+.rpst-bottom-cta:after{content:"🪔  🧚  🪔  🪷  🪔";display:block;text-align:center;font-size:clamp(25px,4vw,42px);letter-spacing:clamp(4px,2vw,16px);margin:18px auto 0;filter:drop-shadow(0 0 10px #ffd45c);animation:rangoli-float 2.6s ease-in-out infinite alternate}
+.rpst-bottom-cta h2,.rpst-bottom-cta p{color:#fff!important;text-shadow:0 2px 8px rgba(20,0,55,.45)!important;position:relative}
+.rpst-bottom-cta .btn{position:relative;background:#fff4c7!important;color:#34106b!important;border:2px solid #ffd45c!important;font-weight:900!important;box-shadow:0 8px 24px rgba(15,0,55,.35)!important}
+/* Improve text contrast on all pale cards and FAQ rows */
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,.rpst-faq details,.crash-note,.syllabus-assessment,.landing-form-body,.landing-form-foot{color:#211044!important}
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,.rpst-faq details p,.rpst-faq summary,.rpst-faq details summary,.crash-note,.syllabus-assessment,.landing-form-body p,.landing-form-foot{color:#302044!important;opacity:1!important;text-shadow:none!important}
+@media(max-width:700px){body:before{width:150px;height:150px;left:-60px;bottom:-48px} .diwali-cartoon-rail{right:5px;top:42%;gap:7px}.diwali-cartoon-rail span{width:34px;height:34px;font-size:20px}.rpst-bottom-cta:before{width:240px;height:240px;bottom:-110px}}
+@media(prefers-reduced-motion:reduce){body:before,.diwali-cartoon-rail span,.rpst-bottom-cta:before,.rpst-bottom-cta:after{animation:none!important}}
+</style>
+<div class="diwali-cartoon-rail" aria-hidden="true"><span>🪔</span><span>🧚</span><span>🌸</span></div>
+
 </body>
 </html>
-
-
 <style id="final-desktop-tablet-navigation-fix">
 /* Reliable clickable navigation on desktop and tablet; preserve the approved mobile header. */
 header{position:sticky;top:0;z-index:20000;isolation:isolate;}
@@ -5123,4 +7068,94 @@ header .brand, header .brand img{position:relative;z-index:20003;pointer-events:
 @media (max-width:600px){
   header .desktop-join-batch{display:none!important;}
 }
+
+/* FINAL FESTIVE THEME + READABILITY PATCH */
+:root{
+ --rp-purple:#4b00d6;--rp-violet:#7416ef;--rp-pink:#ff4fc8;--rp-gold:#ffd75e;
+ --rp-ink:#211044;--rp-card:#fffaf2;--rp-muted:#49345e;
+}
+html{scroll-behavior:smooth}
+body{
+ color:#fff!important;
+ background:
+   radial-gradient(ellipse at 14% 12%,rgba(255,67,206,.28),transparent 28%),
+   radial-gradient(ellipse at 85% 34%,rgba(255,197,64,.16),transparent 25%),
+   radial-gradient(ellipse at 60% 78%,rgba(255,74,199,.20),transparent 32%),
+   linear-gradient(135deg,#2700a8 0%,#5100df 43%,#7b12d9 72%,#3700b8 100%)!important;
+}
+body::before{
+ content:"✦  ✺  ✧  🪔  ✦  ✺  ✧  🪔  ✦";
+ position:fixed;inset:78px 0 auto;z-index:0;pointer-events:none;
+ display:block;text-align:center;letter-spacing:clamp(12px,4vw,54px);
+ font-size:clamp(16px,2vw,28px);color:#ffd75e;opacity:.55;
+ animation:rpFestiveFloat 8s ease-in-out infinite alternate;
+}
+body::after{
+ content:"🪔  🌸  🪔";
+ position:fixed;right:12px;bottom:8px;z-index:0;pointer-events:none;
+ font-size:clamp(22px,3vw,38px);filter:drop-shadow(0 0 12px #ff7bdb);
+ animation:rpDiyaGlow 2.8s ease-in-out infinite alternate;
+}
+@keyframes rpFestiveFloat{from{transform:translateY(0);opacity:.35}to{transform:translateY(12px);opacity:.72}}
+@keyframes rpDiyaGlow{from{filter:drop-shadow(0 0 4px #ffbf4a)}to{filter:drop-shadow(0 0 18px #ff69d4)}}
+body>*{position:relative;z-index:1}
+header,footer{position:relative;z-index:20}
+.rpst-section,.rpst-section.alt{
+ background:transparent!important;color:#fff!important;position:relative;isolation:isolate;
+}
+.rpst-section::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(255,215,94,.42),transparent);pointer-events:none;
+}
+.rpst-head h1,.rpst-head h2,.rpst-head h3,.rpst-head p,
+.rpst-section h1,.rpst-section h2,.rpst-section h3,
+.rpst-section p,.rpst-section li,.rpst-section label,
+.rpst-section summary{ text-shadow:0 1px 2px rgba(25,0,67,.2); }
+.rpst-head h2,.rpst-section h2{color:#fff!important;line-height:1.18;letter-spacing:-.025em}
+.rpst-kicker{color:#ffd75e!important;font-weight:900!important;letter-spacing:.16em!important}
+.rpst-section p,.rpst-section li{color:#fff!important;opacity:1!important;line-height:1.65}
+.rpst-section strong{color:#fff2a6}
+.crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step,
+.rpst-faq details,.crash-note,.syllabus-assessment,
+.landing-form-body,.landing-form-foot{
+ background:var(--rp-card)!important;color:var(--rp-ink)!important;
+ border:1px solid rgba(255,215,94,.72)!important;
+ box-shadow:0 12px 30px rgba(20,0,63,.22)!important;
+}
+.crash-schedule-card h3,.rpst-feature h3,.crash-subject h3,.rpst-step h3,
+.rpst-faq summary,.rpst-faq details summary,
+.crash-schedule-card p,.rpst-feature p,.crash-subject p,.rpst-step p,
+.crash-note,.syllabus-assessment,.landing-form-foot,
+.rpst-section .crash-schedule-card .big{
+ color:var(--rp-ink)!important;opacity:1!important;text-shadow:none!important;
+}
+.crash-schedule-card .big{color:#c51d64!important;font-weight:900!important}
+.rpst-icon,.rpst-step-num{background:#4b16c9!important;color:#fff!important}
+.rpst-faq details summary{font-weight:800!important;padding:17px 20px;cursor:pointer}
+.rpst-faq details p{color:#49345e!important;text-shadow:none!important;padding:0 20px 18px}
+.crash-note{border-radius:16px!important;padding:16px 20px!important}
+.crash-subject,.crash-schedule-card,.rpst-feature,.rpst-step{transition:transform .28s ease,box-shadow .28s ease}
+.crash-subject:hover,.crash-schedule-card:hover,.rpst-feature:hover,.rpst-step:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,0,63,.32)!important}
+.google-form-wrap{width:100%;max-width:760px;margin:0 auto;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 15px 38px rgba(15,0,55,.25)}
+.google-form-wrap iframe{display:block;width:100%;height:640px;min-height:560px;max-height:72vh;border:0;background:#fff}
+.landing-form-body{padding:14px!important;border-radius:22px!important}
+.landing-form-foot{max-width:760px;margin:12px auto 0;border-radius:12px!important;text-align:center;padding:14px!important}
+.landing-form-foot a{color:#5a16d8!important;font-weight:900}
+.rpst-section a:not(.btn):not(.button){color:#fff2a6}
+.rpst-section .btn,.rpst-section button{transition:transform .2s ease,box-shadow .2s ease}
+.rpst-section .btn:hover,.rpst-section button:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,215,94,.24)}
+/* retain contrast in hero and video frame */
+.video-section,.crash-hero,.landing-hero{position:relative}
+@media(max-width:700px){
+ body::before{top:66px;letter-spacing:8px;font-size:15px}
+ body::after{font-size:24px;right:6px;bottom:6px}
+ .crash-schedule-grid,.rpst-feature-grid,.crash-subjects,.rpst-steps{grid-template-columns:1fr!important}
+ .crash-schedule-card,.rpst-feature,.crash-subject,.rpst-step{padding:22px!important}
+ .google-form-wrap iframe{height:620px;max-height:none}
+ .rpst-head h2,.rpst-section h2{font-size:clamp(27px,7vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
 </style>
